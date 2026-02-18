@@ -18,8 +18,8 @@
 
 
 ### Nicolás Angulo
-- **Rol sugerido:** 
-- **Mini bio:** 
+- **Rol sugerido:**Programador
+- **Mini bio:** Estudiante de ingeniería de sistemas con sólida actitud de aprendizaje y fuerte interés en el desarrollo de aplicaciones front-end y back-end.
 <p align="center">
   <img src="https://github.com/user-attachments/assets/ec1b5ac4-799a-4ce7-8116-5c5a7468a7c7" width="150" alt="foto">
 </p>
