@@ -1,9 +1,10 @@
 # Integrantes
 
 ### Nicolás Díaz Granados
-- **Rol sugerido:** 
-- **Mini bio:** 
-- **Foto:** ![Nicolás Díaz Granados](url)
+- **Rol sugerido:Scrum Master/Lead Designer** 
+- **Mini bio: Ingeniero de Sistemas en formación con experiencia en modelado, visualización e interpretación de datos. Actualmente trabajo como supervisor de entrenamiento de modelos de IA. Dominio nativo del ingles y experimentado como monitor de materias de programación** 
+- **Foto:** 
+![PFP](https://github.com/user-attachments/assets/fe144cbd-7ca5-41eb-bfc7-de6280f3f5f1)
 
 ### Andres Doncel Martinez
 - **Rol sugerido:** Programador
