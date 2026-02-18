@@ -8,7 +8,9 @@
 ### Andres Doncel Martinez
 - **Rol sugerido:** 
 - **Mini bio:** Estudiante de Ingeniería de Sistemas, apasionado por la tecnología y el trabajo en equipo. Me gusta crear proyectos prácticos que resuelvan problemas reales
-- **Foto:** 
+- **Foto:**  
+<img src="https://github.com/user-attachments/assets/2e4a8aa7-180a-42da-a55c-e086390791db" width="150">
+
 ### Nicolás Angulo
 - **Rol sugerido:** 
 - **Mini bio:** 
