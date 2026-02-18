@@ -15,9 +15,9 @@
 - **Foto:** ![Nicolás Angulo](URL_O_RUTA_DE_LA_FOTO)
 
 ### Juan Esteban Vera
-- **Rol sugerido:**
-- **Mini bio:** 
-- **Foto:** ![Juan Esteban Vera](URL_O_RUTA_DE_LA_FOTO)
+- **Rol sugerido:**Programador
+- **Mini bio:** Ingeniero de Sistemas en formación con experiencia en desarrollo de software, estructuras de datos y sistemas concurrentes. Interesado en la construcción de soluciones tecnológicas eficientes, desde el backend hasta aplicaciones móviles, con énfasis en optimización algorítmica y aplicaciones con impacto social.
+- **Foto:**
 
 ### Luis Diaz
 - **Rol sugerido:**
