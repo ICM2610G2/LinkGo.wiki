@@ -1,4 +1,4 @@
-[text](url)# Integrantes
+# Integrantes
 
 ### Nicolás Díaz Granados
 - **Rol sugerido:Scrum Master/Lead Designer** 
