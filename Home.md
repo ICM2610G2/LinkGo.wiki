@@ -35,8 +35,4 @@ A continuación, las historias base de LinkGO:
 
 ---
 
-### 3) Pantallas principales (mockups)
-Incluye capturas o enlace a tu prototipo:
-
-- **Herramient** Figma
-- **Capturas:**
+### 3) [Pantallas principales (mockups)](mockup.md)
