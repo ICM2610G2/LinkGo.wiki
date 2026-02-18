@@ -1,4 +1,9 @@
-# Friendevs — LinkGO> 
+<p align="center">
+  <img width="512" height="308" alt="logo Friendevs"
+  src="https://github.com/user-attachments/assets/d53c2897-9f89-4e67-8aa1-7b195ae79c22">
+<p align="center">
+
+# LinkGO
 
 ## Nombre del grupo
 **Friendevs**
