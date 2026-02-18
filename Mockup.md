@@ -30,8 +30,9 @@ Prototipo visual de una aplicación social basada en ubicación que permite comp
 # Inicio
 
 <div align="center">
-<img src="images/Inicio.png" width="280">
+<img src="https://github.com/user-attachments/assets/7b1f0a1f-3fa2-46ab-8ea5-f58d154f611c">
 </div>
+
 
 ### Descripción
 
@@ -87,7 +88,7 @@ Feed social donde los miembros comparten momentos y actualizaciones.
 # Chat
 
 <div align="center">
-<img src="images/Chat.png" width="280">
+<img src="https://github.com/user-attachments/assets/5151c1f2-e300-408d-ab7f-df2f26a60293" width="280">
 </div>
 
 ### Descripción
@@ -106,8 +107,9 @@ Sistema de mensajería entre usuarios y grupos.
 # Hotspots
 
 <div align="center">
-<img src="images/Hotspots.png" width="280">
+<img src="https://github.com/user-attachments/assets/a4f48cf7-4c68-4654-b327-24a7901c191e" width="280">
 </div>
+
 
 ### Descripción
 
@@ -125,8 +127,9 @@ Colecciones de fotos organizadas por ubicación.
 # Meet Up
 
 <div align="center">
-<img src="images/Meet.png" width="280">
+<img src="https://github.com/user-attachments/assets/d784e3a5-c53d-4dd3-a978-a154408285a0">
 </div>
+
 
 ### Descripción
 
@@ -144,7 +147,7 @@ Herramienta para coordinar encuentros entre usuarios.
 # Profile
 
 <div align="center">
-<img src="images/Profile.png" width="280">
+<img src="https://github.com/user-attachments/assets/fdd6c6fb-283d-402b-996b-7853c41b5804" width="280">
 </div>
 
 ### Descripción
