@@ -1,4 +1,4 @@
-## Integrantes
+# Integrantes
 
 ### Nicolás Díaz Granados
 - **Rol sugerido:** 
