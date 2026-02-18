@@ -1,4 +1,4 @@
-# Integrantes
+[text](url)# Integrantes
 
 ### Nicolás Díaz Granados
 - **Rol sugerido:Scrum Master/Lead Designer** 
@@ -20,7 +20,9 @@
 ### Nicolás Angulo
 - **Rol sugerido:** 
 - **Mini bio:** 
-- **Foto:** ![Nicolás Angulo](URL_O_RUTA_DE_LA_FOTO)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ec1b5ac4-799a-4ce7-8116-5c5a7468a7c7" width="150" alt="foto">
+</p>
 
 ### Juan Esteban Vera
 - **Rol sugerido:** Programador
