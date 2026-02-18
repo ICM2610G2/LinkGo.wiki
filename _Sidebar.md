@@ -35,8 +35,10 @@
 ### Luis Diaz
 - **Rol sugerido:**
 - **Mini bio:** Ingeniero de Sistemas en formación con experiencia en tecnologías de la información, estructuras de datos y análisis y diseño de software
-- **Foto:** ![Luis Diaz](URL_O_RUTA_DE_LA_FOTO)
-
+- **Foto:** 
+<p align="center">
+ <img src="https://github.com/user-attachments/assets/f26d8de6-5f27-4393-87f7-1341690e8a1e"  width="150">
+</p>
 
 
 ---
