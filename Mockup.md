@@ -50,8 +50,9 @@ Pantalla principal que introduce la aplicación y permite acceder a sus funciona
 # Live Map
 
 <div align="center">
-<img src="images/Map.png" width="280">
+<img src="https://github.com/user-attachments/assets/fa6b26de-a494-46a8-af30-f1a27cb6a41e" width="280">
 </div>
+
 
 ### Descripción
 
