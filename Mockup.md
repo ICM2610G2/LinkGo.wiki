@@ -70,8 +70,10 @@ Visualización de usuarios en tiempo real sobre el mapa.
 # Circle Feed
 
 <div align="center">
-<img src="images/Feed.png" width="280">
+<img src="https://github.com/user-attachments/assets/5b139533-3546-40a0-b556-f5e4009041a8" width="280">
 </div>
+
+
 
 ### Descripción
 
