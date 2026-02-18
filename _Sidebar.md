@@ -17,7 +17,8 @@
 ### Juan Esteban Vera
 - **Rol sugerido:**Programador
 - **Mini bio:** Ingeniero de Sistemas en formación con experiencia en desarrollo de software, estructuras de datos y sistemas concurrentes. Interesado en la construcción de soluciones tecnológicas eficientes, desde el backend hasta aplicaciones móviles, con énfasis en optimización algorítmica y aplicaciones con impacto social.
-- **Foto:**
+- **Foto:**![WhatsApp Image 2026-02-17 at 10 08 11 PM](https://github.com/user-attachments/assets/fd872ca7-d1dd-4137-bf0c-e00d89c9d06a)
+
 
 ### Luis Diaz
 - **Rol sugerido:**
