@@ -35,4 +35,4 @@ A continuación, las historias base de LinkGO:
 
 ---
 
-### 3) [Pantallas principales (mockups)](mockup.md)
+### 3) [Pantallas principales](Mockup.md)
