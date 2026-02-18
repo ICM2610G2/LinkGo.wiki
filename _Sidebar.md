@@ -6,7 +6,7 @@
 - **Foto:** ![Nicolás Díaz Granados](url)
 
 ### Andres Doncel Martinez
-- **Rol sugerido:** 
+- **Rol sugerido:** Programador
 - **Mini bio:** Estudiante de Ingeniería de Sistemas, apasionado por la tecnología y el trabajo en equipo. Me gusta crear proyectos prácticos que resuelvan problemas reales
 - **Foto:**  
 <p align="center">
