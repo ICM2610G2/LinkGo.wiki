@@ -50,7 +50,7 @@ Pantalla principal que introduce la aplicación y permite acceder a sus funciona
 # Live Map
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/fa6b26de-a494-46a8-af30-f1a27cb6a41e" width="280">
+<img src="https://github.com/user-attachments/assets/573d46dc-5b20-4bf1-ba2a-d898fb61a9f6">
 </div>
 
 
@@ -70,9 +70,8 @@ Visualización de usuarios en tiempo real sobre el mapa.
 # Circle Feed
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/5b139533-3546-40a0-b556-f5e4009041a8" width="280">
+<img src="https://github.com/user-attachments/assets/deb4e6bc-acca-4f66-9fcf-02e8482faeab">
 </div>
-
 
 
 ### Descripción
@@ -91,7 +90,7 @@ Feed social donde los miembros comparten momentos y actualizaciones.
 # Chat
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/5151c1f2-e300-408d-ab7f-df2f26a60293" width="280">
+<img src="https://github.com/user-attachments/assets/ec83dab8-4a72-42d8-8d7b-f34529c7c0e9">
 </div>
 
 ### Descripción
