@@ -8,6 +8,8 @@
 
 Prototipo visual de una aplicación social basada en ubicación que permite compartir momentos, ver amigos en tiempo real y crear experiencias grupales.
 
+Link de Figma: https://www.figma.com/proto/H0ZUy6UOMdaRbd5LAcZTax/LinkGo?node-id=0-1&t=6pZxRcE3BOrcGbHD-1
+
 </div>
 
 ---
@@ -109,7 +111,7 @@ Sistema de mensajería entre usuarios y grupos.
 # Hotspots
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/a4f48cf7-4c68-4654-b327-24a7901c191e" width="280">
+<img src="https://github.com/user-attachments/assets/320cdd85-a156-42a0-b4b5-efd10f9eb04c">
 </div>
 
 
@@ -129,7 +131,7 @@ Colecciones de fotos organizadas por ubicación.
 # Meet Up
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/d784e3a5-c53d-4dd3-a978-a154408285a0">
+<img src="https://github.com/user-attachments/assets/53b3b5d3-d7bd-4ac3-8228-d3453f475504">
 </div>
 
 
@@ -149,8 +151,9 @@ Herramienta para coordinar encuentros entre usuarios.
 # Profile
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/fdd6c6fb-283d-402b-996b-7853c41b5804" width="280">
+<img src="https://github.com/user-attachments/assets/243dfba6-ad93-49cf-839d-de496548d619">
 </div>
+
 
 ### Descripción
 
