@@ -22,7 +22,7 @@ A continuación, las historias base de LinkGO:
 
 - **Crea Hotspots:** Como usuario, quiero crear un hotspot social para invitar a más amigos a unirse y fomentar encuentros presenciales.
 - **Rastrea amigos:** Como usuario, quiero ver la ubicación aproximada de mis amigos, para sentirme conectado y coordinar encuentros sin invadir su privacidad. 
-- **Crea rutas:** Como usuario, quiero conocer rutas, distancia y tiempo aproximado de llegada hacia mis amigos y hotspots
+- **Consulta rutas:** Como usuario, quiero conocer rutas, distancia y tiempo aproximado de llegada hacia mis amigos y hotspots
 - **Comparte tus momentos:** Como usuario, quiero poder mostrar a mis amigos fotos de donde he estado.
 - **Mantén rachas:** Como usuario, quiero mantener rachas de interacción con mis amigos, para motivarnos a vernos y participar activamente en la plataforma.
 -**Pide ayuda**: Como usuario, quiero poder informar mi estado de seguridad a traves de la app a mis amigos y/o autoridades.
