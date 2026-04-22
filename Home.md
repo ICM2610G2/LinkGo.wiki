@@ -32,7 +32,8 @@ A continuación, las historias base de LinkGO:
 
 ### 2) Diagrama de clases
 - **imagen:**  
-<img width="1062" height="700" alt="LinkGOCLASSDIAGRAM drawio (1)" src="https://github.com/user-attachments/assets/75e7cec1-2304-470c-8abb-90c37b6cbd1f" />
+<img width="1062" height="700" alt="LinkGOCLASSDIAGRAM drawio (1)" src="https://github.com/user-attachments/assets/f139c19d-7ae9-40a0-9894-a1845e5a4d29" />
+
 
 ---
 
