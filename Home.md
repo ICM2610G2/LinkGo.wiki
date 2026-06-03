@@ -24,10 +24,10 @@ A continuación, las historias base de LinkGO:
 - **Rastrea amigos:** Como usuario, quiero ver la ubicación aproximada de mis amigos, para sentirme conectado y coordinar encuentros sin invadir su privacidad. 
 - **Consulta rutas:** Como usuario, quiero conocer rutas, distancia y tiempo aproximado de llegada hacia mis amigos y hotspots
 - **Comparte tus momentos:** Como usuario, quiero poder mostrar a mis amigos fotos de donde he estado.
-- **Mantén rachas:** Como usuario, quiero mantener rachas de interacción con mis amigos, para motivarnos a vernos y participar activamente en la plataforma.
--**Pide ayuda**: Como usuario, quiero poder informar mi estado de seguridad a traves de la app a mis amigos y/o autoridades.
--**Personaliza**: Como usuario quiero poder personalizar mi perfil a mi gusto usando contenido multimedia.
-
+- **Participa Diario:** Como usuario, me quiero ver motivado a postear diario para ver lo que mis amigos han subido hoy.
+- **Pide ayuda**: Como usuario, quiero poder informar mi estado de seguridad a traves de la app a mis amigos y/o autoridades.
+- **Mantente al dia:** Como usuario, quiero recibir notificaciones cuando mis amigos me envian mensajes para poder estar al tanto de lo ultimo. 
+- **Personaliza**: Como usuario quiero poder personalizar mi perfil a mi gusto usando contenido multimedia.
 ---
 
 ### 2) Diagrama de clases
